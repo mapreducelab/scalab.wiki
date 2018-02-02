@@ -1,7 +1,7 @@
 Traits/Abstract Classes
 Common features:
 * Traits or abstract classes do not have the constructors
-* They both can not be instantiated (no need to perform **new **operation) during the referencing   
+* They both can not be instantiated (no need to perform NEW operation) during the referencing   
 Difference:
 * Class or Abstract Class can only has one super class
 * Class or Abstract Class can extends multiple traits (extends trait1 with trait2 and etc...) or traits and abstract class (extends traits1 with abstract_class1 and etc..)
