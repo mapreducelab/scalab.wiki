@@ -1,5 +1,5 @@
 # Traits/Abstract Classes
-Traits/Abstract Classes
+
 ## Common features:
 
 * Traits or abstract classes do not have the constructors
@@ -13,14 +13,18 @@ Traits/Abstract Classes
 
 -- What is construction? Constructor is the class body
 
-Traits should be used for the designing/addition the functionality and abstract classes should be use for the independent meaning
+Traits should be used for the designing/addition the functionality and abstract classes should be used for the independent meaning
 
-Please refer to the traits_example.
-Execution example from the command line:
+Please refer to the traits_example in the **scalab **module.
 
-$scalac ./traits_example.scala  -- will compile the scala code
+### the example of execution from the command line:
 
-$ scala ./traits_example.scala  -- will run the scala code
+**$scalac ./traits_example.scala**  -- will compile the scala code
+
+**$scala ./traits_example.scala**  -- will run the scala code
+
+Output:
+
 train is stopped
 car started
 car is started
