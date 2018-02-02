@@ -1,4 +1,5 @@
 # Traits/Abstract Classes
+Traits/Abstract Classes
 ## Common features:
 
 * Traits or abstract classes do not have the constructors
