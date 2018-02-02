@@ -1,0 +1,1 @@
+[Scala programs and scripts](https://www.cc.gatech.edu/~simpkins/teaching/spsu/cs3693scala/fall2011/lectures/lec02-programs.pdf)
