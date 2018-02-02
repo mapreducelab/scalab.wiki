@@ -13,3 +13,15 @@
 -- What is construction? Constructor is the class body
 
 Traits should be used for the designing/addition the functionality and abstract classes should be use for the independent meaning
+
+Please refer to the traits_example.
+Execution example from the command line:
+
+$scalac ./traits_example.scala  -- will compile the scala code
+
+$ scala ./traits_example.scala  -- will run the scala code
+train is stopped
+car started
+car is started
+car is stopped
+
