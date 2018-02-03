@@ -51,6 +51,15 @@ Output
 `this is trait 3`
 
 
+Please refer to the example of _TraitLimitationByInheritance _ to understand the trait limitation extension.
+There are some code with explanation which intentionally are commented out. You should un-comment the code in order to reproduce the compilation error.
+
+`$ scala TraitLimitationByInheritance.scala`
+
+ Output
+
+`Don't forgot to drink plenty of water`
+`Sleep at least 8 hours in a day!!!`
 
 
 
