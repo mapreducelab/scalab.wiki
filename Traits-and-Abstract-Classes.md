@@ -36,7 +36,9 @@ Please refer to the traits_example in the **scalab **module.
 
 `car is stopped`
 
-If you are extending more than one traits and each trait has the same method, then Scala compiler will choose only last extended method. The _override _word should be used if the subsequent trait uses the same method name.
+If you are extending more than one traits and each trait has the same method, then Scala compiler will choose only last extended method. The _override_ word should be used if the subsequent trait uses the same method name.
+If we do not have default implementation in trait then the _override_ key word is not needed.
+
 Please refer to the _MultipleTraitsExtension_ example
 
 ### Example of execution:
