@@ -18,6 +18,7 @@ The following declaration is invalid:
 `}`
 
 While the abstract class can accept the constructor parameter 
+
 `abstract class AC (val id: int) {`
 `...`
 `}`
