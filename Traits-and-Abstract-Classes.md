@@ -13,20 +13,44 @@
 
 -- What is construction? Constructor is the class body
 
-Traits should be used for the designing/addition the functionality and abstract classes should be used for the independent meaning
+Traits should be used for the designing/addition the functionality and abstract classes should be used for the independent meaning.
+Traits are needed to indirectly achieve multiple inheritance.
+Regular classes are needed for the object creation.
 
 Please refer to the traits_example in the **scalab **module.
 
 ### the example of execution from the command line:
 
-**$scalac ./traits_example.scala**  -- will compile the scala code
+`$scalac ./traits_example.scala`  -- will compile the scala code
 
-**$scala ./traits_example.scala**  -- will run the scala code
+`$scala ./traits_example.scala`  -- will run the scala code
 
-Output:
+### Output
 
-train is stopped
-car started
-car is started
-car is stopped
+`train is stopped`
+
+`car started`
+
+`car is started`
+
+`car is stopped`
+
+If you are extending more than one traits and each trait has the same method, then Scala compiler will choose only last extended method. The _override _word should be used if the next trait uses the same method name.
+Please refer to the _MultipleTraitsExtension_ example
+
+### Example of execution:
+
+`$scala MultipleTraitsExtension.scala`
+
+
+Output
+
+`this is trait 3`
+
+
+
+
+
+
+
 
