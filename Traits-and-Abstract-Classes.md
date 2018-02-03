@@ -9,7 +9,18 @@
 * Class or Abstract Class can only has one super class
 * Class or Abstract Class can extends multiple traits (extends trait1 with trait2 and etc...) or traits and abstract class (extends traits1 with abstract_class1 and etc..)
 * Abstract classes can be ported and called in Java, Traits can not be ported in Java
-* Abstract classes can have the contract parameters and type parameters while traits can only have the type parameters
+* Abstract classes can have the contractor parameters and type parameters while traits can only have the type parameters.
+
+The following declaration is invalid:
+
+`trait t (val id: int) {`
+`...`
+`}`
+
+While the abstract class can accept the constructor parameter 
+`abstract class AC (val id: int) {`
+`...`
+`}`
 
 -- What is construction? Constructor is the class body
 
