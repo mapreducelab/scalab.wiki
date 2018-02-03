@@ -32,14 +32,21 @@ This is also called a `singleton `object since it's created only once. You do no
 
 ### Output
 
-Constructor begins
-still inside contsructor
-Customer Info => 10,Liza Korotkaya, 1975
-(Your temperature is ,98)
-Constructor begins
-still inside contsructor
-Customer Info => 11,Vasya Eremenko, 1910
-(Your temperature is ,92)
+`Constructor begins`
+
+`still inside contsructor`
+
+`Customer Info => 10,Liza Korotkaya, 1975`
+
+`(Your temperature is ,98)`
+
+`Constructor begins`
+
+`still inside contsructor`
+
+`Customer Info => 11,Vasya Eremenko, 1910`
+
+`(Your temperature is ,92)`
 
 
 
