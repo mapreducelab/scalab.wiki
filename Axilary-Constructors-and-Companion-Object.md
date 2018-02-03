@@ -6,8 +6,9 @@ The axilary constructors can have one, multiple, zero or mixture arguments.
 * Also each constructor must call one of the previously defined constructor
 
 You can have the same name for the class and object declaration. This type of objects are called - companion objects.
+Companion object contain already instantiated fields.
 They used to declare the constants or types which are common for all the objects. We can associate it to the static blocks in Java. These static fields we put in one object CompaionObject (please refer to the code example).
-This is also called a `singleton `object. You do not need to re-create it and new parameter is not available in reference to this object:
+This is also called a `singleton `object since it's created only once. You do not need to re-create it and new parameter is not available in reference to this object:
 
 ` def this(customerID: String, customerTemperature: Int)  {`
 
@@ -24,6 +25,21 @@ This is also called a `singleton `object. You do not need to re-create it and ne
   `var defaultCustomerYOB = "1910"`
 
   `}`
+
+`$ scalac -d ../../../target/classes CompanionObject.scala`
+
+`$ scala -d ../../../target/classes CompanionObject.scala`
+
+### Output
+
+Constructor begins
+still inside contsructor
+Customer Info => 10,Liza Korotkaya, 1975
+(Your temperature is ,98)
+Constructor begins
+still inside contsructor
+Customer Info => 11,Vasya Eremenko, 1910
+(Your temperature is ,92)
 
 
 
