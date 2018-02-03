@@ -3,7 +3,7 @@
 ## Common features:
 
 * Traits or abstract classes do not have the constructors
-* They both can not be instantiated (no need to perform NEW operation) during the referencing  
+* They both can not be instantiated (no need to perform NEW operation) during the referencing. They can consist both abstract and non-abstract methods and abstract fields
  
 ## Difference:
 * Class or Abstract Class can only has one super class
@@ -13,6 +13,7 @@
 
 -- What is construction? Constructor is the class body
 
+It's recommended to use traits to implement base behaivor since class can only extends single abstract class but implement multiple traits.
 Traits should be used for the designing/addition the functionality and abstract classes should be used for the independent meaning.
 Traits are similar to Java interfaces but in traits we can have default implementation.
 Traits are needed to indirectly achieve multiple inheritance.
