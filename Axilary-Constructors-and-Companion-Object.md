@@ -26,9 +26,11 @@ This is also called a `singleton `object since it's created only once. You do no
 
   `}`
 
-`$ scalac -d ../../../target/classes CompanionObject.scala`
+[_to compile and execute scala classes_](https://scala-lang.org/documentation/your-first-lines-of-scala.html)
 
-`$ scala -d ../../../target/classes CompanionObject.scala`
+`$ scalac -d target/classes src/main/scala/CompanionObject.scala`
+
+`$ scala -cp target/classes CompanionObject`
 
 ### Output
 
